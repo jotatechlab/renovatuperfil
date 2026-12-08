@@ -1,0 +1,1334 @@
+!<DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Renova TU Perfil | Micaela Ridella — Community &amp; Social Media Manager</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Montserrat (general), Playfair Display Italic (editorial) y Raleway (logotipo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&family=Raleway:wght@800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              violet: '#492257',
+              violetDark: '#361642',
+              violetMid: '#5A2B6B',
+              lilac: '#E9D1F1',
+              light: '#F6F6F6',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            logo: ['Raleway', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Configuración tipográfica y cromática general */
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #492257;
+      color: #F6F6F6;
+      overflow-x: hidden;
+    }
+
+    .editorial-italic {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 600;
+      color: #E9D1F1;
+      letter-spacing: 0.01em;
+    }
+
+    /* Logotipo superior izquierdo en Raleway negrita (weight 800) */
+    .brand-logo {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: max-content;
+      font-family: 'Raleway', sans-serif;
+      font-weight: 800;
+      color: #FFFFFF;
+      user-select: none;
+    }
+
+    .brand-logo-line1 {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 800;
+      font-size: 1.56rem;
+      letter-spacing: -0.02em;
+      line-height: 0.95;
+      color: #FFFFFF;
+      display: block;
+    }
+
+    .brand-logo-line2 {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      width: 100%;
+      margin-top: 2px;
+      line-height: 0.95;
+    }
+
+    .brand-logo-tu {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: -0.085em;
+      margin-right: 0.14em;
+      color: #FFFFFF;
+    }
+
+    .brand-logo-perfil {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 800;
+      font-size: 1.36rem;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    /* Fondo atmosférico sutil en tonos violetas de marca */
+    .bg-brand-atmosphere {
+      background-color: #492257;
+      background-image:
+        radial-gradient(circle at 10% 15%, rgba(233, 209, 241, 0.13) 0%, transparent 42%),
+        radial-gradient(circle at 90% 70%, rgba(233, 209, 241, 0.10) 0%, transparent 46%),
+        radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.05) 0%, transparent 55%);
+    }
+
+    /* Recuadros de métricas */
+    .stat-box {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(233, 209, 241, 0.24);
+      backdrop-filter: blur(8px);
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .stat-box:hover {
+      transform: translateY(-3px);
+      border-color: rgba(233, 209, 241, 0.55);
+      background: rgba(255, 255, 255, 0.11);
+    }
+
+    /* Tarjetas claras en blanco #F6F6F6 / #FFFFFF */
+    .brand-card {
+      background-color: #F6F6F6;
+      color: #492257;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .brand-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(24, 8, 30, 0.45);
+    }
+
+    /* Compensación de anclas para barra superior fija */
+    section[id] {
+      scroll-margin-top: 88px;
+    }
+  </style>
+</head>
+
+<body class="bg-brand-atmosphere antialiased selection:bg-[#E9D1F1] selection:text-[#492257]">
+
+  <!-- ===================================================================== -->
+  <!-- BARRA DE NAVEGACIÓN SUPERIOR FIJA (STICKY TOP: 0)                     -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-[#492257]/95 backdrop-blur-md border-b border-white/15 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+
+        <!-- IZQUIERDA: Logotipo 'Renova TU Perfil' en Raleway ExtraBold (#FFFFFF) -->
+        <a href="#inicio" class="flex items-center shrink-0 group focus:outline-none" aria-label="Renova TU Perfil - Inicio">
+          <div class="brand-logo transition-transform duration-200 group-hover:scale-[1.02]">
+            <span class="brand-logo-line1">Renova</span>
+            <span class="brand-logo-line2">
+              <span class="brand-logo-tu">TU</span><span class="brand-logo-perfil">Perfil</span>
+            </span>
+          </div>
+        </a>
+
+        <!-- CENTRO: Enlaces suaves de navegación (Desktop) -->
+        <nav class="hidden md:flex items-center justify-center gap-1 lg:gap-2" aria-label="Navegación principal">
+          <a href="#inicio" class="px-3.5 py-2 rounded-full text-xs lg:text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+            INICIO
+          </a>
+          <a href="#servicios" class="px-3.5 py-2 rounded-full text-xs lg:text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+            SERVICIOS
+          </a>
+          <a href="#experiencia" class="px-3.5 py-2 rounded-full text-xs lg:text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+            EXPERIENCIA
+          </a>
+          <a href="#planes" class="px-3.5 py-2 rounded-full text-xs lg:text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+            PLANES
+          </a>
+        </nav>
+
+        <!-- DERECHA: 3 Botones circulares compactos solo con ícono SVG + Menú móvil -->
+        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+          <!-- WhatsApp -->
+          <a href="https://wa.me/5491126600273" target="_blank" rel="noopener noreferrer"
+             aria-label="Contactar por WhatsApp"
+             title="WhatsApp"
+             class="w-10 h-10 rounded-full bg-[#F6F6F6] text-[#492257] hover:bg-[#E9D1F1] flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-105">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.188-1.359a9.923 9.923 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.453 9.969-9.969A9.914 9.914 0 0 0 19.08 4.92 9.908 9.908 0 0 0 12.031 2Zm5.82 14.273c-.246.695-1.434 1.328-1.992 1.414-.512.078-1.156.113-1.867-.113-.434-.137-.988-.32-1.699-.629-2.988-1.289-4.938-4.297-5.086-4.496-.148-.199-1.215-1.617-1.215-3.086 0-1.469.77-2.191 1.043-2.488.273-.297.598-.371.797-.371.199 0 .398.004.574.012.184.008.43-.07.672.512.246.598.844 2.066.918 2.215.074.148.125.32.023.52-.102.199-.148.32-.297.496-.148.176-.313.395-.449.531-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.473.125.648-.074.176-.199.746-.871.945-1.172.199-.297.398-.246.672-.148.273.102 1.742.82 2.039.969.297.148.496.223.57.348.074.125.074.723-.172 1.418Z"/>
+            </svg>
+          </a>
+
+          <!-- Correo electrónico -->
+          <a href="mailto:micaela.community1@gmail.com"
+             aria-label="Enviar correo electrónico"
+             title="Correo electrónico"
+             class="w-10 h-10 rounded-full bg-[#F6F6F6] text-[#492257] hover:bg-[#E9D1F1] flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-105">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/renovatuperfil/" target="_blank" rel="noopener noreferrer"
+             aria-label="Visitar Instagram de Renova TU Perfil"
+             title="Instagram"
+             class="w-10 h-10 rounded-full bg-[#F6F6F6] text-[#492257] hover:bg-[#E9D1F1] flex items-center justify-center shadow-md transition-transform duration-200 hover:scale-105">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+
+          <!-- Botón Hamburguesa (Móvil) -->
+          <button id="mobile-menu-btn" type="button"
+                  aria-label="Abrir menú de navegación"
+                  aria-expanded="false"
+                  class="md:hidden w-10 h-10 rounded-full bg-white/10 text-white hover:bg-white/20 flex items-center justify-center transition-colors">
+            <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="7" y2="7" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="17" y2="17" />
+            </svg>
+            <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#361642] border-t border-white/15 px-4 pt-3 pb-5 space-y-1.5">
+      <a href="#inicio" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+        INICIO
+      </a>
+      <a href="#servicios" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+        SERVICIOS
+      </a>
+      <a href="#experiencia" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+        EXPERIENCIA
+      </a>
+      <a href="#planes" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold tracking-wider text-[#F6F6F6] hover:bg-white/10 hover:text-[#E9D1F1] transition-colors">
+        PLANES
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 1: INICIO (#inicio)                                           -->
+    <!-- ===================================================================== -->
+    <section id="inicio" class="pt-12 pb-16 md:pt-20 md:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto">
+
+        <!-- Etiqueta superior -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-[#E9D1F1]/30 text-[#E9D1F1] text-xs font-bold tracking-widest uppercase mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#E9D1F1]"></span>
+          </div>
+
+        <!-- Título principal con acento cursivo -->
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#F6F6F6] leading-[1.12] tracking-tight">
+          Estrategias que <span class="editorial-italic font-normal">conectan</span> y hacen crecer tu marca de forma <span class="editorial-italic font-normal">orgánica</span>
+        </h1>
+
+        <!-- Presentación unificada -->
+        <p class="mt-7 max-w-3xl text-base sm:text-lg md:text-xl text-[#F6F6F6]/90 font-normal leading-relaxed">
+          Soy <strong class="font-bold text-white">Micaela Ridella</strong>, fundadora de <strong class="font-bold text-[#E9D1F1]">Renova Tu Perfil</strong>. Acompaño a emprendedores y empresas a construir y potenciar su presencia digital a través de estrategias de contenido auténticas, creativas y alineadas con sus objetivos.
+
+
+        </p>
+
+        <!-- 3 Recuadros de estadísticas limpias (sin nombres de proyectos ni recuadros debajo) -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+          <div class="stat-box rounded-2xl p-6 md:p-7">
+            <p class="text-3xl sm:text-4xl font-extrabold text-[#E9D1F1] tracking-tight">+4 años</p>
+            <p class="mt-2 text-sm font-medium text-[#F6F6F6]/90">Gestión de redes y crecimiento orgánico</p>
+          </div>
+
+          <div class="stat-box rounded-2xl p-6 md:p-7">
+            <p class="text-3xl sm:text-4xl font-extrabold text-[#E9D1F1] tracking-tight">+164,4%</p>
+            <p class="mt-2 text-sm font-medium text-[#F6F6F6]/90">Crecimiento de comunidad</p>
+          </div>
+
+          <div class="stat-box rounded-2xl p-6 md:p-7">
+            <p class="text-3xl sm:text-4xl font-extrabold text-[#E9D1F1] tracking-tight">+251.268</p>
+            <p class="mt-2 text-sm font-medium text-[#F6F6F6]/90">Visualizaciones</p>
+          </div>
+        </div>
+
+        <!-- Texto de enfoque y etiquetas de rubros -->
+        <div class="mt-10 md:mt-12 pt-8 border-t border-white/15">
+          <p class="text-sm sm:text-base md:text-lg text-[#F6F6F6]/90 leading-relaxed max-w-4xl">
+            Cada proyecto es un desafío y una oportunidad para transformar perfiles en espacios claros, coherentes y con propósito. Trabajamos con planificación semanal, tendencias actuales y una comunicación cercana que convierte seguidores en una comunidad real.
+          </p>
+
+          <div class="mt-6">
+            <p class="text-xs font-bold uppercase tracking-[0.15em] text-[#E9D1F1] mb-3.5">
+              Rubros acompañados
+            </p>
+            <div class="flex flex-wrap gap-2 sm:gap-2.5">
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Estética</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Eventos</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Espiritualidad</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Logística </span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Astrología</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Inmobiliaria</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Pádel &amp; Torneos</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Indumentaria personalizada</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Música &amp; Bandas</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Salud &amp; Consultorios</span>
+              <span class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white/10 text-[#F6F6F6] border border-white/15">Pilates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 2: SERVICIOS — SOLUCIONES INTEGRALES (#servicios)             -->
+    <!-- ===================================================================== -->
+    <section id="servicios" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#361642]/55 border-y border-white/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#E9D1F1]">¿EN QUÉ PUEDO AYUDARTE?</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-[#F6F6F6] tracking-tight">
+            Soluciones <span class="editorial-italic font-normal">integrales</span>
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-[#F6F6F6]/85">
+            Acompañamiento completo para ordenar, profesionalizar y potenciar la comunicación digital de tu marca.
+          </p>
+        </div>
+
+        <!-- Grid de 6 tarjetas de servicios -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. Estrategia de contenido -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="6" />
+                <circle cx="12" cy="12" r="2" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Estrategia de contenido
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Crear una estrategia de contenido clara y con propósito alineada a los objetivos de tu marca.
+            </p>
+          </article>
+
+          <!-- 2. Organización y planificación -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                <line x1="16" x2="16" y1="2" y2="6" />
+                <line x1="8" x2="8" y1="2" y2="6" />
+                <line x1="3" x2="21" y1="10" y2="10" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Organización y planificación
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Organizar y planificar tus publicaciones para que no tengas que improvisar cada semana.
+            </p>
+          </article>
+
+          <!-- 3. Diseño y presencia visual -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Diseño y presencia visual
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Mejorar tu presencia en redes creando contenido visualmente atractivo y que conecte con tu público.
+            </p>
+          </article>
+
+          <!-- 4. Crecimiento orgánico -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                <polyline points="16 7 22 7 22 13" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Crecimiento orgánico
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Crecer de forma orgánica con ideas creativas y constancia.
+            </p>
+          </article>
+
+          <!-- 5. Identidad y optimización de perfil -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Identidad y optimización de perfil
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Definir la identidad de la marca y optimizar el perfil incluyendo biografía, selección de paleta de colores y tipografía.
+            </p>
+          </article>
+
+          <!-- 6. Gestión de comunidad -->
+          <article class="brand-card rounded-3xl p-7 border border-[#E9D1F1]">
+            <div class="w-12 h-12 rounded-2xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center mb-5 shadow-md">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-extrabold text-[#492257] leading-snug">
+              Gestión de comunidad
+            </h3>
+            <p class="mt-3 text-sm text-[#492257]/85 leading-relaxed">
+              Gestionar tu comunidad respondiendo mensajes, interactuando y cuidando el vínculo con tus seguidores.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 3: EXPERIENCIA — CASOS DE ÉXITO Y TRABAJOS REALIZADOS         -->
+    <!-- ===================================================================== -->
+    <section id="experiencia" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#E9D1F1]">RESULTADOS Y TRAYECTORIA</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-[#F6F6F6] tracking-tight">
+            Casos de <span class="editorial-italic font-normal">éxito</span> y trabajos realizados
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-[#F6F6F6]/85">
+            Filtra por rubro para revisar el reto, la solución aplicada y los resultados reportados.
+          </p>
+        </div>
+
+        <!-- Botones de filtro interactivos -->
+        <div id="filter-controls" class="mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3" role="tablist" aria-label="Filtrar casos y rubros">
+          <button type="button" data-filter="todos"
+                  class="filter-btn active px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#E9D1F1] text-[#492257] shadow-md transition-all">
+            Todos
+          </button>
+          <button type="button" data-filter="estetica"
+                  class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-[#F6F6F6] hover:bg-white/20 border border-white/15 transition-all">
+            Estética 
+          </button>
+          <button type="button" data-filter="eventos"
+                  class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-[#F6F6F6] hover:bg-white/20 border border-white/15 transition-all">
+            Eventos
+          </button>
+          <button type="button" data-filter="comunidad"
+                  class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-[#F6F6F6] hover:bg-white/20 border border-white/15 transition-all">
+            Comunidad
+          </button>
+          <button type="button" data-filter="b2b"
+                  class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-[#F6F6F6] hover:bg-white/20 border border-white/15 transition-all">
+            Logística
+          </button>
+          <button type="button" data-filter="otros"
+                  class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-[#F6F6F6] hover:bg-white/20 border border-white/15 transition-all">
+            Otros rubros
+          </button>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- 5 CASOS DE ÉXITO DESTACADOS (Logos SVG, sin nombres personales) -->
+        <!-- =============================================================== -->
+        <div id="casos-exito-grid" class="mt-12 space-y-6">
+
+          <!-- CASO 1: Microblading y Micropigmentación -->
+          <article class="portfolio-item brand-card rounded-3xl p-6 sm:p-8 border-2 border-[#E9D1F1] shadow-xl" data-type="exito" data-rubro="estetica">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
+              <!-- Logo circular estilo Studio Jessa con mariposa dorada sobre fondo marmolado lila (sin nombre personal) -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-white border border-[#492257]/15 flex items-center justify-center p-2.5 shrink-0 shadow-sm mx-auto lg:mx-0">
+                <svg class="w-full h-full" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Microblading y Micropigmentación">
+                  <defs>
+                    <radialGradient id="marbleLilac" cx="35%" cy="30%" r="75%">
+                      <stop offset="0%" stop-color="#F6EFFA" />
+                      <stop offset="55%" stop-color="#DFC4EC" />
+                      <stop offset="100%" stop-color="#C8A2DC" />
+                    </radialGradient>
+                    <linearGradient id="goldButter" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#D4AF37" />
+                      <stop offset="50%" stop-color="#B89028" />
+                      <stop offset="100%" stop-color="#9A7318" />
+                    </linearGradient>
+                    <path id="studioArc" d="M 34 74 A 46 46 0 0 1 126 74" />
+                  </defs>
+                  <!-- Círculo marmolado con borde dorado -->
+                  <circle cx="80" cy="80" r="70" fill="url(#marbleLilac)" stroke="url(#goldButter)" stroke-width="5" />
+                  <!-- Vetas sutiles marmoladas -->
+                  <path d="M25 65 C55 45, 95 95, 138 62" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3" fill="none" />
+                  <path d="M32 105 C65 82, 102 122, 130 98" stroke="#6E3582" stroke-opacity="0.18" stroke-width="2.5" fill="none" />
+                  <!-- Texto curvo superior 'STUDIO' -->
+                  <text fill="#5E236E" font-family="Montserrat, sans-serif" font-weight="700" font-size="13" letter-spacing="4">
+                    <textPath href="#studioArc" startOffset="50%" text-anchor="middle">STUDIO</textPath>
+                  </text>
+                  <!-- Mariposa dorada central -->
+                  <g fill="url(#goldButter)">
+                    <!-- Ala izquierda superior e inferior -->
+                    <path d="M78 82 C62 56, 34 54, 36 74 C38 86, 56 90, 76 86 C58 92, 42 104, 48 118 C52 126, 68 118, 78 96 Z" />
+                    <!-- Ala derecha superior e inferior -->
+                    <path d="M82 82 C98 56, 126 54, 124 74 C122 86, 104 90, 84 86 C102 92, 118 104, 112 118 C108 126, 92 118, 82 96 Z" />
+                    <!-- Cuerpo y antenas -->
+                    <rect x="78.5" y="68" width="3" height="36" rx="1.5" />
+                    <path d="M79 69 C75 61, 70 58, 67 59" stroke="#9A7318" stroke-width="1.6" stroke-linecap="round" fill="none" />
+                    <path d="M81 69 C85 61, 90 58, 93 59" stroke="#9A7318" stroke-width="1.6" stroke-linecap="round" fill="none" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Contenido del Caso 1 -->
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-[11px] font-bold uppercase tracking-wider">
+                    Caso de Éxito
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#E9D1F1] text-[#492257] text-[11px] font-bold uppercase tracking-wider">
+                    Estética &amp; PMU
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold text-[#492257]">
+                  Microblading y Micropigmentación
+                </h3>
+                <p class="mt-1 text-xs sm:text-sm font-semibold text-[#492257]/75">
+                  Inicio de gestión: 447 seguidores &nbsp;|&nbsp; Actual: 1.182 seguidores
+                </p>
+
+                <!-- Resultados destacados -->
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    +164,4% crecimiento de comunidad
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    216,0 mil visualizaciones
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    +73,8% visitas al perfil
+                  </span>
+                </div>
+
+                <!-- Reto y Solución -->
+                <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-[#492257]/15 text-xs sm:text-sm text-[#492257]/90 leading-relaxed">
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Reto:</span>
+                    Lograr mayor presencia digital, profesionalizar sus redes sociales, mostrar sus trabajos de micropigmentación y aumentar el alcance de forma sostenida.
+                  </div>
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Solución:</span>
+                    Construcción integral de branding para lograr una identidad clara y coherente, junto con una estrategia de contenido 100% humanizado enfocada en generar cercanía y conexión real con la audiencia.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 2: Academia de Técnicas Avanzadas en Micropigmentación -->
+          <article class="portfolio-item brand-card rounded-3xl p-6 sm:p-8 border-2 border-[#E9D1F1] shadow-xl" data-type="exito" data-rubro="estetica">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
+              <!-- Logo dorado JANS Studio -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-white border border-[#492257]/15 flex items-center justify-center p-2.5 shrink-0 shadow-sm mx-auto lg:mx-0">
+                <svg class="w-full h-full" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Academia de Técnicas Avanzadas en Micropigmentación">
+                  <defs>
+                    <linearGradient id="jansGold" x1="15%" y1="15%" x2="85%" y2="85%">
+                      <stop offset="0%" stop-color="#F2D785" />
+                      <stop offset="50%" stop-color="#C89E3C" />
+                      <stop offset="100%" stop-color="#9A721E" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="8" y="8" width="144" height="144" rx="22" fill="#FCF9F2" stroke="#EAD8A8" stroke-width="2" />
+                  <!-- Destello superior izquierdo -->
+                  <path d="M40 36 L42.5 46.5 L53 49 L42.5 51.5 L40 62 L37.5 51.5 L27 49 L37.5 46.5 Z" fill="url(#jansGold)" />
+                  <!-- Texto JANS -->
+                  <text x="80" y="86" text-anchor="middle" fill="url(#jansGold)" font-family="Montserrat, sans-serif" font-weight="800" font-size="34" letter-spacing="2">JANS</text>
+                  <!-- Subtítulo Studio en cursiva -->
+                  <text x="92" y="110" text-anchor="middle" fill="#A67E26" font-family="Playfair Display, serif" font-style="italic" font-weight="600" font-size="22">Studio</text>
+                </svg>
+              </div>
+
+              <!-- Contenido del Caso 2 -->
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-[11px] font-bold uppercase tracking-wider">
+                    Caso de Éxito
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#E9D1F1] text-[#492257] text-[11px] font-bold uppercase tracking-wider">
+                    Estética &amp; PMU
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold text-[#492257]">
+                  Academia de Técnicas Avanzadas en Micropigmentación
+                </h3>
+
+                <!-- Resultados destacados -->
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    40,4 mil visualizaciones en 30 días
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    1.746 seguidores
+                  </span>
+                </div>
+
+                <!-- Reto y Solución -->
+                <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-[#492257]/15 text-xs sm:text-sm text-[#492257]/90 leading-relaxed">
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Reto:</span>
+                    Actualizar la imagen de la marca y atraer nuevas potenciales clientas y alumnas a través de una comunicación más clara y estratégica.
+                  </div>
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Solución:</span>
+                    Rebranding completo, renovación de logotipo e historias destacadas y desarrollo de una estrategia de contenido humanizando la marca para generar confianza, visibilidad y consultas.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 3: Productora de eventos -->
+          <article class="portfolio-item brand-card rounded-3xl p-6 sm:p-8 border-2 border-[#E9D1F1] shadow-xl" data-type="exito" data-rubro="eventos">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
+              <!-- Logo neón magenta DDHARMA night club -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-[#160B1C] border border-[#492257]/20 flex items-center justify-center p-2.5 shrink-0 shadow-sm mx-auto lg:mx-0">
+                <svg class="w-full h-full" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Productora de eventos">
+                  <defs>
+                    <linearGradient id="neonMagenta" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#FF47D1" />
+                      <stop offset="50%" stop-color="#E11D9A" />
+                      <stop offset="100%" stop-color="#9B1FE8" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="6" y="6" width="148" height="148" rx="20" fill="#160B1C" stroke="#E11D9A" stroke-opacity="0.45" stroke-width="2" />
+                  <!-- Líneas de energía estilo brush -->
+                  <path d="M22 62 L138 58" stroke="#FF47D1" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 4" />
+                  <path d="M26 94 L134 90" stroke="#9B1FE8" stroke-opacity="0.4" stroke-width="1.5" />
+                  <text x="80" y="82" text-anchor="middle" fill="url(#neonMagenta)" font-family="Montserrat, sans-serif" font-weight="800" font-size="21" letter-spacing="1.5">DDHARMA</text>
+                  <text x="80" y="106" text-anchor="middle" fill="#FF7CE5" font-family="Playfair Display, serif" font-style="italic" font-weight="600" font-size="16">night club</text>
+                </svg>
+              </div>
+
+              <!-- Contenido del Caso 3 -->
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-[11px] font-bold uppercase tracking-wider">
+                    Caso de Éxito
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#E9D1F1] text-[#492257] text-[11px] font-bold uppercase tracking-wider">
+                    Eventos
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold text-[#492257]">
+                  Productora de eventos
+                </h3>
+
+                <!-- Resultados destacados -->
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    21,3 mil visualizaciones en los primeros 30 días
+                  </span>
+                </div>
+
+                <!-- Reto y Solución -->
+                <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-[#492257]/15 text-xs sm:text-sm text-[#492257]/90 leading-relaxed">
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Reto:</span>
+                    Lanzar la productora de eventos desde cero, comunicar la apertura y posicionar el proyecto ante su público objetivo.
+                  </div>
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Solución:</span>
+                    Definición de identidad visual (colores y tipografía), optimización de biografía y desarrollo de contenido estratégico para cada evento.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 4: Espacio de Comunidad y Expansión -->
+          <article class="portfolio-item brand-card rounded-3xl p-6 sm:p-8 border-2 border-[#E9D1F1] shadow-xl" data-type="exito" data-rubro="comunidad">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
+              <!-- Logo globo terráqueo y nudo celta VOCES UNIDAS -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-white border border-[#492257]/15 flex items-center justify-center p-2.5 shrink-0 shadow-sm mx-auto lg:mx-0">
+                <svg class="w-full h-full" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Espacio de Comunidad y Expansión">
+                  <defs>
+                    <radialGradient id="earthGrad" cx="35%" cy="35%" r="70%">
+                      <stop offset="0%" stop-color="#A5E4FF" />
+                      <stop offset="65%" stop-color="#48A9E6" />
+                      <stop offset="100%" stop-color="#2268A8" />
+                    </radialGradient>
+                    <path id="vocesArc" d="M 28 76 A 52 52 0 0 1 132 76" />
+                  </defs>
+                  <!-- Arco superior 'VOCES UNIDAS' -->
+                  <text fill="#5E4A8B" font-family="Montserrat, sans-serif" font-weight="700" font-size="11.5" letter-spacing="2">
+                    <textPath href="#vocesArc" startOffset="50%" text-anchor="middle">VOCES UNIDAS</textPath>
+                  </text>
+                  <!-- Globo terráqueo -->
+                  <circle cx="80" cy="92" r="44" fill="url(#earthGrad)" />
+                  <path d="M56 76 C66 72, 74 82, 70 92 C66 102, 54 106, 52 94 Z" fill="#E6F7FF" fill-opacity="0.75" />
+                  <path d="M88 70 C98 72, 108 82, 102 96 C96 108, 86 104, 86 90 Z" fill="#E6F7FF" fill-opacity="0.7" />
+                  <!-- Nudo celta cuaternario azul y dorado -->
+                  <g stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M80 56 C94 56, 94 78, 80 92 C66 78, 66 56, 80 56 Z" stroke="#1E4B94" stroke-width="4.5" fill="none" />
+                    <path d="M80 128 C94 128, 94 106, 80 92 C66 106, 66 128, 80 128 Z" stroke="#1E4B94" stroke-width="4.5" fill="none" />
+                    <path d="M44 92 C44 78, 66 78, 80 92 C66 106, 44 106, 44 92 Z" stroke="#1E4B94" stroke-width="4.5" fill="none" />
+                    <path d="M116 92 C116 78, 94 78, 80 92 C94 106, 116 106, 116 92 Z" stroke="#1E4B94" stroke-width="4.5" fill="none" />
+                    <!-- Espirales doradas internas -->
+                    <circle cx="80" cy="68" r="3" fill="#D49B2A" />
+                    <circle cx="80" cy="116" r="3" fill="#D49B2A" />
+                    <circle cx="56" cy="92" r="3" fill="#D49B2A" />
+                    <circle cx="104" cy="92" r="3" fill="#D49B2A" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Contenido del Caso 4 -->
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-[11px] font-bold uppercase tracking-wider">
+                    Caso de Éxito
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#E9D1F1] text-[#492257] text-[11px] font-bold uppercase tracking-wider">
+                    Comunidad
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold text-[#492257]">
+                  Espacio de Comunidad y Expansión
+                </h3>
+
+                <!-- Resultados destacados -->
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    251.268 visualizaciones
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    +1.772,5% cuentas alcanzadas
+                  </span>
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    +2.500 nuevos seguidores
+                  </span>
+                </div>
+
+                <!-- Reto y Solución -->
+                <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-[#492257]/15 text-xs sm:text-sm text-[#492257]/90 leading-relaxed">
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Reto:</span>
+                    Potenciar una cuenta enfocada en educar a su audiencia con el objetivo de crecer y ampliar su alcance de manera orgánica.
+                  </div>
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Solución:</span>
+                    Desarrollo de contenido educativo y de valor alineado con los objetivos de la comunidad, logrando un crecimiento exponencial en alcance e interacciones.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASO 5: Logística Internacional y Campañas B2B -->
+          <article class="portfolio-item brand-card rounded-3xl p-6 sm:p-8 border-2 border-[#E9D1F1] shadow-xl" data-type="exito" data-rubro="b2b">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8">
+              <!-- Logo corporativo gris y naranja NETZ GLOBAL -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-white border border-[#492257]/15 flex items-center justify-center p-2.5 shrink-0 shadow-sm mx-auto lg:mx-0">
+                <svg class="w-full h-full" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Logística Internacional y Campañas B2B">
+                  <rect x="8" y="8" width="144" height="144" rx="22" fill="#FFFFFF" />
+                  <!-- Tipografía corporativa NETZ -->
+                  <text x="80" y="82" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="34" letter-spacing="1">
+                    <tspan fill="#3A3D40">N</tspan><tspan fill="#F26722">ETZ</tspan>
+                  </text>
+                  <!-- Subtítulo GLOBAL -->
+                  <text x="80" y="102" text-anchor="middle" fill="#3A3D40" font-family="Montserrat, sans-serif" font-weight="700" font-size="11.5" letter-spacing="7.5">GLOBAL</text>
+                  <!-- Barra corporativa naranja inferior -->
+                  <rect x="34" y="114" width="92" height="4" rx="2" fill="#F26722" />
+                </svg>
+              </div>
+
+              <!-- Contenido del Caso 5 -->
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-[11px] font-bold uppercase tracking-wider">
+                    Caso de Éxito
+                  </span>
+                  <span class="px-3 py-1 rounded-full bg-[#E9D1F1] text-[#492257] text-[11px] font-bold uppercase tracking-wider">
+                    B2B &amp; Logística
+                  </span>
+                </div>
+
+                <h3 class="text-xl sm:text-2xl font-extrabold text-[#492257]">
+                  Logística Internacional y Campañas B2B
+                </h3>
+
+                <!-- Resultados destacados -->
+                <div class="mt-3.5 flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-xl bg-white border border-[#492257]/15 text-xs sm:text-sm font-bold text-[#492257]">
+                    Campaña de LinkedIn Ads B2B
+                  </span>
+                </div>
+
+                <!-- Reto y Solución -->
+                <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-[#492257]/15 text-xs sm:text-sm text-[#492257]/90 leading-relaxed">
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Reto:</span>
+                    Diseñar piezas gráficas profesionales para una campaña de LinkedIn Ads orientada a captar potenciales clientes corporativos en comercio exterior.
+                  </div>
+                  <div>
+                    <span class="font-extrabold uppercase tracking-wider text-[#492257] block mb-1">Solución:</span>
+                    Desarrollo de una serie de piezas gráficas enfocadas en comunicar los mensajes clave de manera clara y visualmente efectiva, respetando los lineamientos de marca y las especificaciones de la plataforma.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- =============================================================== -->
+        <!-- 7 RUBROS ADICIONALES DE EXPERIENCIA (Solo oración descriptiva)  -->
+        <!-- =============================================================== -->
+        <div id="otros-rubros-wrapper" class="mt-12">
+          <h3 class="text-lg sm:text-xl font-bold text-[#E9D1F1] mb-5 text-center sm:text-left">
+            Experiencia en otros rubros
+          </h3>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- 1. Astrología y espiritualidad -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Astrología y espiritualidad</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Creación de contenido educativo, carruseles visuales y estética mística para fortalecer el vínculo con la comunidad.
+              </p>
+            </article>
+
+            <!-- 2. Inmobiliaria -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Inmobiliaria</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Presentación estratégica de propiedades, recorridos visuales y comunicación profesional orientada a generar consultas calificadas.
+              </p>
+            </article>
+
+            <!-- 3. Pádel y torneos -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M5.6 5.6c3.2 3.2 3.2 9.6 0 12.8" />
+                    <path d="M18.4 5.6c-3.2 3.2-3.2 9.6 0 12.8" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Pádel y torneos</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Diseño de piezas dinámicas para difusión de fechas, categorías, inscripciones y cobertura de torneos.
+              </p>
+            </article>
+
+            <!-- 4. Indumentaria personalizada -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Indumentaria personalizada</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Catálogo visual atractivo, muestra de detalles de confección y contenido cercano para impulsar pedidos a medida.
+              </p>
+            </article>
+
+            <!-- 5. Banda de rock -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18V5l12-2v13" />
+                    <circle cx="6" cy="18" r="3" />
+                    <circle cx="18" cy="16" r="3" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Banda de rock</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Comunicación de lanzamientos, fechas en vivo y piezas con identidad artística para conectar con seguidores y nuevos oyentes.
+              </p>
+            </article>
+
+            <!-- 6. Consultorio médico -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1]" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Consultorio médico</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Contenido informativo claro, empático y profesional para brindar confianza a pacientes y ordenar consultas.
+              </p>
+            </article>
+
+            <!-- 7. Pilates -->
+            <article class="portfolio-item brand-card rounded-2xl p-6 border border-[#E9D1F1] sm:col-span-2 lg:col-span-1" data-type="experiencia" data-rubro="otros">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-9 h-9 rounded-xl bg-[#492257] text-[#E9D1F1] flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="5" r="2" />
+                    <path d="m6 12 6-3 6 3" />
+                    <path d="m8 20 4-7 4 7" />
+                  </svg>
+                </span>
+                <h4 class="text-base font-extrabold text-[#492257]">Pilates</h4>
+              </div>
+              <p class="text-sm text-[#492257]/85 leading-relaxed">
+                Comunicación enfocada en bienestar, movimiento consciente y beneficios de cada clase para atraer alumnos y fidelizar la comunidad.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECCIÓN 4: PLANES DE GESTIÓN (#planes)                                -->
+    <!-- ===================================================================== -->
+    <section id="planes" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-[#361642]/55 border-t border-white/10">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-[#E9D1F1]">PROPUESTAS MENSUALES</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-[#F6F6F6] tracking-tight">
+            Planes de <span class="editorial-italic font-normal">gestión</span>
+          </h2>
+          <p class="mt-3 text-sm sm:text-base text-[#F6F6F6]/85">
+            Elegí la modalidad que mejor acompañe la etapa actual de tu marca.
+          </p>
+        </div>
+
+        <!-- Grid de 4 Planes (sin montos ni publicación simple) -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
+
+          <!-- 1. Plan BÁSICO -->
+          <div class="brand-card rounded-3xl p-7 flex flex-col justify-between border border-[#E9D1F1]">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-[#E9D1F1]/70 text-[#492257] text-xs font-extrabold uppercase tracking-wider">
+                Plan
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold text-[#492257]">BÁSICO</h3>
+              <p class="mt-2.5 text-xs sm:text-sm text-[#492257]/85 leading-relaxed">
+                Pensado para marcas que buscan empezar a crecer progresivamente con estrategia y constancia.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#492257] border-t border-[#492257]/15 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Gestión de redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Pack de diseños mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Estrategia mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Análisis de perfil y optimización de biografía</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Portada para historias destacadas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Calendario de contenidos mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>5 historias semanales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>2 publicaciones semanales (Reel / Carrusel / Imagen) + copy estratégico</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-[#492257]/15">
+              <p class="text-[11px] sm:text-xs text-[#492257]/75 leading-relaxed">
+                No incluye la creación de contenido, pero puede sumarse como servicio adicional.
+              </p>
+            </div>
+          </div>
+
+          <!-- 2. Plan CRECIMIENTO (Destacado) -->
+          <div class="brand-card rounded-3xl p-7 flex flex-col justify-between border-4 border-[#E9D1F1] relative shadow-2xl">
+            <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-[#492257] text-[#E9D1F1] border border-[#E9D1F1] text-[11px] font-extrabold uppercase tracking-wider shadow">
+              Destacado
+            </div>
+
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-[#492257] text-[#E9D1F1] text-xs font-extrabold uppercase tracking-wider">
+                Plan
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold text-[#492257]">CRECIMIENTO</h3>
+              <p class="mt-2.5 text-xs sm:text-sm text-[#492257]/85 leading-relaxed">
+                Enfocado en resultados concretos: posicionamiento, alcance y profesionalización de la marca.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#492257] border-t border-[#492257]/15 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Gestión de redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Pack de diseños mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Estrategia mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Análisis de perfil y optimización de biografía</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Portada para historias destacadas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Calendario de contenidos mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Moderación de comentarios</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Reporte mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>10 historias semanales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>3 publicaciones semanales (Reel / Carrusel / Imagen) + copy estratégico</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-[#492257]/15">
+              <p class="text-[11px] sm:text-xs text-[#492257]/75 leading-relaxed">
+                No incluye la creación de contenido, pero puede sumarse como servicio adicional.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. Plan PRO -->
+          <div class="brand-card rounded-3xl p-7 flex flex-col justify-between border border-[#E9D1F1]">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-[#E9D1F1]/70 text-[#492257] text-xs font-extrabold uppercase tracking-wider">
+                Plan
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold text-[#492257]">PRO</h3>
+              <p class="mt-2.5 text-xs sm:text-sm text-[#492257]/85 leading-relaxed">
+                Enfocado en el crecimiento, posicionamiento, resultados reales y expansión de tu marca.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#492257] border-t border-[#492257]/15 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Gestión de redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Pack de diseños mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Estrategia mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Análisis de perfil y optimización de biografía</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Portada para historias destacadas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Calendario de contenidos mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Moderación de comentarios</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Reporte mensual</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Respuesta a mensajes</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>10 historias semanales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>3 publicaciones semanales (Reel / Carrusel / Imagen) + copy estratégico</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-[#492257]/15">
+              <p class="text-[11px] sm:text-xs font-semibold text-[#492257] leading-relaxed">
+                Incluye creación de contenido presencial 1 vez al mes (sujeto a ubicación).
+              </p>
+            </div>
+          </div>
+
+          <!-- 4. Plan META ADS -->
+          <div class="brand-card rounded-3xl p-7 flex flex-col justify-between border border-[#E9D1F1]">
+            <div>
+              <div class="inline-block px-3 py-1 rounded-full bg-[#E9D1F1]/70 text-[#492257] text-xs font-extrabold uppercase tracking-wider">
+                Plan
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold text-[#492257]">META ADS</h3>
+              <p class="mt-2.5 text-xs sm:text-sm text-[#492257]/85 leading-relaxed">
+                Pensado para potenciar el alcance de tu marca y atraer clientes mediante campañas publicitarias estratégicas.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-xs sm:text-sm text-[#492257] border-t border-[#492257]/15 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Definición de objetivos y segmentación de audiencia</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Configuración y administración de campañas en Meta Ads</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Optimización creativa de anuncios y copies persuasivos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-0.5 text-[#492257] font-extrabold">✓</span>
+                  <span>Seguimiento continuo de métricas y reporte de resultados</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-[#492257]/15">
+              <p class="text-[11px] sm:text-xs text-[#492257]/75 leading-relaxed">
+                Ideal para complementar la gestión orgánica o impulsar lanzamientos específicos.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Cierre de sección Planes con 2 botones de consulta -->
+        <div class="mt-14 max-w-3xl mx-auto text-center rounded-3xl bg-white/10 border border-[#E9D1F1]/30 p-7 sm:p-10 backdrop-blur-md">
+          <p class="text-lg sm:text-2xl font-bold text-[#F6F6F6] leading-snug">
+            Si no sabés cuál se adapta mejor a vos, <span class="editorial-italic font-normal">escribime y lo definimos juntos</span>
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
+            <a href="https://wa.me/5491126600273" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-[#F6F6F6] text-[#492257] hover:bg-[#E9D1F1] font-bold text-sm shadow-lg transition-transform duration-200 hover:scale-[1.02]">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.477 1.332 4.992L2 22l5.188-1.359a9.923 9.923 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.453 9.969-9.969A9.914 9.914 0 0 0 19.08 4.92 9.908 9.908 0 0 0 12.031 2Zm5.82 14.273c-.246.695-1.434 1.328-1.992 1.414-.512.078-1.156.113-1.867-.113-.434-.137-.988-.32-1.699-.629-2.988-1.289-4.938-4.297-5.086-4.496-.148-.199-1.215-1.617-1.215-3.086 0-1.469.77-2.191 1.043-2.488.273-.297.598-.371.797-.371.199 0 .398.004.574.012.184.008.43-.07.672.512.246.598.844 2.066.918 2.215.074.148.125.32.023.52-.102.199-.148.32-.297.496-.148.176-.313.395-.449.531-.148.148-.305.309-.133.605.176.297.777 1.281 1.668 2.074 1.148 1.023 2.113 1.34 2.41 1.488.297.148.473.125.648-.074.176-.199.746-.871.945-1.172.199-.297.398-.246.672-.148.273.102 1.742.82 2.039.969.297.148.496.223.57.348.074.125.074.723-.172 1.418Z"/>
+              </svg>
+              <span>Consultar por WhatsApp</span>
+            </a>
+
+            <a href="https://www.instagram.com/renovatuperfil/" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-transparent text-[#F6F6F6] border-2 border-[#E9D1F1] hover:bg-[#E9D1F1] hover:text-[#492257] font-bold text-sm transition-all duration-200 hover:scale-[1.02]">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <span>Consultar por Instagram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PIE DE PÁGINA MINIMALISTA (SIN BARRA DE NAVEGACIÓN REPETIDA)          -->
+  <!-- ===================================================================== -->
+  <footer class="py-8 px-4 sm:px-6 lg:px-8 bg-[#361642] border-t border-white/10 text-center">
+    <p class="text-xs sm:text-sm text-[#F6F6F6]/70">
+      © <span id="current-year"></span> Renova TU Perfil — Community Manager &amp; Social Media Manager. Todos los derechos reservados.
+    </p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS DE INTERACTIVIDAD (MENÚ MÓVIL Y FILTROS DE EXPERIENCIA)       -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        // Año actual en el pie de página
+        const yearSpan = document.getElementById('current-year');
+        if (yearSpan) {
+          yearSpan.textContent = new Date().getFullYear();
+        }
+
+        // Control del menú móvil
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-menu-open');
+        const iconClose = document.getElementById('icon-menu-close');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+            if (iconOpen && iconClose) {
+              iconOpen.classList.toggle('hidden', !isHidden);
+              iconClose.classList.toggle('hidden', isHidden);
+            }
+          });
+
+          mobileLinks.forEach((link) => {
+            link.addEventListener('click', () => {
+              mobileMenu.classList.add('hidden');
+              menuBtn.setAttribute('aria-expanded', 'false');
+              if (iconOpen && iconClose) {
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+              }
+            });
+          });
+        }
+
+        // Filtrado interactivo por rubro en la sección Experiencia
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        const otrosWrapper = document.getElementById('otros-rubros-wrapper');
+        const casosGrid = document.getElementById('casos-exito-grid');
+
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const selectedFilter = btn.getAttribute('data-filter');
+
+            // Actualizar estado visual de los botones
+            filterButtons.forEach((b) => {
+              b.classList.remove('active', 'bg-[#E9D1F1]', 'text-[#492257]', 'font-bold', 'shadow-md');
+              b.classList.add('bg-white/10', 'text-[#F6F6F6]', 'font-semibold', 'border', 'border-white/15');
+            });
+            btn.classList.add('active', 'bg-[#E9D1F1]', 'text-[#492257]', 'font-bold', 'shadow-md');
+            btn.classList.remove('bg-white/10', 'text-[#F6F6F6]', 'font-semibold', 'border', 'border-white/15');
+
+            let visibleExitos = 0;
+            let visibleOtros = 0;
+
+            portfolioItems.forEach((item) => {
+              const rubro = item.getAttribute('data-rubro');
+              const type = item.getAttribute('data-type');
+              const shouldShow = selectedFilter === 'todos' || rubro === selectedFilter;
+
+              if (shouldShow) {
+                item.classList.remove('hidden');
+                if (type === 'exito') visibleExitos++;
+                if (type === 'experiencia') visibleOtros++;
+              } else {
+                item.classList.add('hidden');
+              }
+            });
+
+            if (casosGrid) {
+              casosGrid.classList.toggle('hidden', visibleExitos === 0);
+            }
+            if (otrosWrapper) {
+              otrosWrapper.classList.toggle('hidden', visibleOtros === 0);
+            }
+          });
+        });
+      } catch (error) {
+        console.error('Error al inicializar la interactividad:', error);
+      }
+    });
+  </script>
+</body>
+</html>
